@@ -1,0 +1,25 @@
+{
+  "products": [
+    { "id": 1, "name": "Fresh Cow Milk", "category": "Dairy", "price": 62, "unit": "1 L", "stock": 120 },
+    { "id": 2, "name": "Buffalo Milk", "category": "Dairy", "price": 74, "unit": "1 L", "stock": 80 },
+    { "id": 3, "name": "Set Curd", "category": "Dairy", "price": 48, "unit": "500 g", "stock": 14 },
+    { "id": 4, "name": "A2 Ghee", "category": "Dairy", "price": 780, "unit": "500 ml", "stock": 36 },
+    { "id": 5, "name": "Cold-pressed Groundnut Oil", "category": "Cold-pressed oil", "price": 420, "unit": "1 L", "stock": 52 },
+    { "id": 6, "name": "Cold-pressed Sesame Oil", "category": "Cold-pressed oil", "price": 560, "unit": "1 L", "stock": 8 },
+    { "id": 7, "name": "Cold-pressed Coconut Oil", "category": "Cold-pressed oil", "price": 390, "unit": "1 L", "stock": 40 }
+  ],
+  "customers": [
+    { "id": 1, "name": "Ananya Rao", "phone": "9876501234", "city": "Hyderabad" },
+    { "id": 2, "name": "Karthik Reddy", "phone": "9123456780", "city": "Secunderabad" },
+    { "id": 3, "name": "Meera Iyer", "phone": "9988776655", "city": "Hyderabad" },
+    { "id": 4, "name": "Rohit Verma", "phone": "9090909090", "city": "Medchal" }
+  ],
+  "orders": [
+    { "id": 1, "customerId": 1, "customerName": "Ananya Rao", "productId": 1, "productName": "Fresh Cow Milk", "quantity": 30, "total": 1860, "status": "Delivered", "date": "2026-11-28" },
+    { "id": 2, "customerId": 2, "customerName": "Karthik Reddy", "productId": 5, "productName": "Cold-pressed Groundnut Oil", "quantity": 2, "total": 840, "status": "Out for delivery", "date": "2026-12-03" },
+    { "id": 3, "customerId": 3, "customerName": "Meera Iyer", "productId": 4, "productName": "A2 Ghee", "quantity": 1, "total": 780, "status": "Packed", "date": "2026-12-04" },
+    { "id": 4, "customerId": 4, "customerName": "Rohit Verma", "productId": 3, "productName": "Set Curd", "quantity": 6, "total": 288, "status": "Pending", "date": "2026-12-05" },
+    { "id": 5, "customerId": 1, "customerName": "Ananya Rao", "productId": 6, "productName": "Cold-pressed Sesame Oil", "quantity": 1, "total": 560, "status": "Pending", "date": "2026-12-06" },
+    { "id": 6, "customerId": 3, "customerName": "Meera Iyer", "productId": 2, "productName": "Buffalo Milk", "quantity": 15, "total": 1110, "status": "Cancelled", "date": "2026-11-20" }
+  ]
+}
